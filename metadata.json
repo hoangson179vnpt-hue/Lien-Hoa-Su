@@ -1,0 +1,6 @@
+{
+  "name": "Liên Hoa Tạng",
+  "description": "Thư viện Phật giáo trực tuyến với bài pháp thoại, video thiền tập, kinh Phật tụng niệm, thơ thiền và triển lãm tôn ảnh Phật.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
