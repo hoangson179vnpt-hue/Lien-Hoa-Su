@@ -1,16 +1,18 @@
+
 {
   "name": "Liên Hoa Sư",
   "short_name": "Liên Hoa Sư",
-  "description": "Ung dung Phat phap",
+  "description": "Ứng dụng Phát pháp",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/favicon.ico",
+      "src": "/icon-512x512.png",
       "sizes": "512x512",
-      "type": "image/x-icon"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
