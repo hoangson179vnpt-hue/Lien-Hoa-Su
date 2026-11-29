@@ -1,8 +1,8 @@
 {
   "name": "Liên Hoa Sư",
   "short_name": "Liên Hoa Sư",
-  "description": "Ứng dụng Phát pháp",
-  "start_url": "/",
+  "description": "Ứng dụng Phát pháp"
+  ,"start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#000000",
