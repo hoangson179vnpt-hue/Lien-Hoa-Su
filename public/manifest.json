@@ -1,2 +1,17 @@
-manifest.json
-Ứng dụng Liên Hoa Sư là ứng dụng để hướng dẩn cho những ai muốn học phật
+
+{
+  "name": "Liên Hoa Sư",
+  "short_name": "Liên Hoa Sư",
+  "description": "Ứng dụng hỗ trợ Phật pháp và trí tuệ nhân tạo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/x-icon"
+    }
+  ]
+}
