@@ -1,8 +1,8 @@
 {
   "name": "Liên Hoa Sư",
   "short_name": "Liên Hoa Sư",
-  "description": "Ứng dụng hỗ trợ Phật pháp và trí tuệ nhân tạo"
-  ,"start_url": "/",
+  "description": "Ung dung Phat phap",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#000000",
@@ -14,4 +14,3 @@
     }
   ]
 }
-
