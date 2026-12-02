@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "vn.lienhoasu.app",
+      "sha256_cert_fingerprints": [
+        "6F:31:D9:AC:DD:8D:68:67:4E:42:81:2D:4F:9E:80:BD:84:C3:7A:4C:A8:9D:77:1F:3A:97:C3:32:BC:14:52:4D"
+      ]
+    }
+  }
+]
