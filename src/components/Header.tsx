@@ -24,7 +24,7 @@ export function Header({ savedCount, onOpenSaved }: HeaderProps) {
           href="#trang-chu"
           className="font-serif text-2xl font-semibold tracking-tight text-[#1C1917] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#78350F]"
         >
-          Liên Hoa Tạng
+          Liên Hoa Sư
         </a>
 
         <nav
