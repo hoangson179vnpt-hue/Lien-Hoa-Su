@@ -9,7 +9,7 @@ Soạn sẵn để dán vào Google Play Console. Phần trong dấu [ ] là vi�
 - **Loại:** Ứng dụng
 - **Miễn phí hay trả phí:** Miễn phí
 - **Danh mục gợi ý:** Sách & Tài liệu tham khảo (hoặc Phong cách sống)
-- **Email liên hệ:** [điền email]
+- **Email liên hệ:** hoangson179.vnpt@gmail.com
 - **Chính sách quyền riêng tư (đường link):** [địa chỉ trang web của bạn]/chinh-sach-quyen-rieng-tu.html
 
 ## Mô tả ngắn (tối đa 80 ký tự)
@@ -49,7 +49,7 @@ Nam mô A Di Đà Phật.
 
 ## Việc cần bạn làm trước khi đăng
 
-1. [ ] Điền email vào trang chính sách quyền riêng tư và vào hồ sơ cửa hàng.
+1. [x] Email liên hệ đã điền: hoangson179.vnpt@gmail.com
 2. [ ] Kiểm tra quyền sử dụng mọi bài pháp, video, ảnh và kinh trong ứng dụng. Nếu là nội dung của người khác thì cần được phép và nên ghi nguồn.
 3. [ ] Đóng gói trang web thành file .aab (dùng PWABuilder hoặc Bubblewrap), kèm file `assetlinks.json` để app mở không còn thanh địa chỉ.
 4. [ ] Chạy thử kín với ít nhất 12 người trong 14 ngày liên tục (bắt buộc với tài khoản cá nhân tạo sau 13/11/2023).
