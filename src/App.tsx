@@ -246,6 +246,9 @@ export default function App() {
             <a href="#tho-va-anh" className="hover:text-[#78350F]">
               Thơ &amp; Hình Ảnh Phật
             </a>
+            <a href="/chinh-sach-quyen-rieng-tu.html" className="hover:text-[#78350F]">
+              Chính sách quyền riêng tư
+            </a>
           </div>
         </div>
       </footer>
